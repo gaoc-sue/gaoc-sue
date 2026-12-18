@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1a1a1a,100:F57C00&height=220&section=header&text=Guilherme%20Andr%C3%A9&fontSize=46&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Dev%20%C2%B7%20UX%2FUI%20%C2%B7%20Estudante%20de%20ADS%20na%20CESAR%20School&descAlignY=58&descSize=16" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,60:000000,100:F57C00&height=200&section=header&text=Guilherme%20Andr%C3%A9&fontSize=46&fontColor=ffffff&fontAlignY=40&desc=Dev%20%C2%B7%20UX%2FUI%20%C2%B7%20Estudante%20de%20ADS%20na%20CESAR%20School&descAlignY=62&descSize=16" />
 </p>
 
 <p align="center">
@@ -98,5 +98,5 @@ const guilherme = {
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F57C00,50:1a1a1a,100:000000&height=120&section=footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:F57C00,40:000000,100:000000&height=8&section=footer" />
 </p>
