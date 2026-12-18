@@ -24,11 +24,12 @@ jobs:
 
       - name: Publicar na branch output
         run: |
+          cp dist/snake-dark.svg /tmp/snake-dark.svg
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout --orphan output
           git rm -rf --cached . > /dev/null
-          git add -f dist/snake-dark.svg
-          git mv -f dist/snake-dark.svg snake-dark.svg
+          cp /tmp/snake-dark.svg ./snake-dark.svg
+          git add snake-dark.svg
           git commit -m "Atualiza cobrinha"
           git push -f origin output
